@@ -48,3 +48,8 @@ though desktop power managers such as KDE's PowerDevil handle the lid themselves
   `idle_prompt` notification, about a minute later.
 - Once a turn ends, the lock is released even if a background shell task Claude
   started is still running.
+
+## Authorship and license
+
+This plugin was mostly written by Claude, Anthropic's AI model. It is released under the
+[WTFPL](LICENSE).
