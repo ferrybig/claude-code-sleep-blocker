@@ -1,0 +1,8 @@
+{
+  "name": "ferrybig-sleep-blocker",
+  "owner": { "name": "Fernando" },
+  "description": "Keeps a Linux laptop awake while Claude Code is working",
+  "plugins": [
+    { "name": "sleep-blocker", "source": "./" }
+  ]
+}

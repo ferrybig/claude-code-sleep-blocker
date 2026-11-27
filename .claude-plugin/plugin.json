@@ -1,0 +1,7 @@
+{
+  "name": "sleep-blocker",
+  "displayName": "Sleep Blocker",
+  "description": "Keeps a Linux machine awake (systemd-inhibit) while Claude is working on a turn, and lets it sleep again once Claude is idle.",
+  "version": "1.0.0",
+  "author": { "name": "Fernando" }
+}
