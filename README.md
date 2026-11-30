@@ -52,4 +52,4 @@ though desktop power managers such as KDE's PowerDevil handle the lid themselves
 ## Authorship and license
 
 This plugin was mostly written by Claude, Anthropic's AI model. It is released under the
-[WTFPL](LICENSE).
+[MIT License](LICENSE).
