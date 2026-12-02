@@ -1,7 +1,25 @@
 {
-  "description": "Hold a systemd sleep inhibitor while Claude is working",
+  "description": "Block automatic sleep while Claude is working",
   "hooks": {
     "UserPromptSubmit": [
+      { "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}\"/scripts/sleep-blocker.sh acquire", "timeout": 10 }] }
+    ],
+    "PreToolUse": [
+      { "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}\"/scripts/sleep-blocker.sh acquire", "timeout": 10 }] }
+    ],
+    "PermissionRequest": [
+      { "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}\"/scripts/sleep-blocker.sh prompt", "timeout": 10 }] }
+    ],
+    "PostToolUse": [
+      { "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}\"/scripts/sleep-blocker.sh acquire", "timeout": 10 }] }
+    ],
+    "PostToolUseFailure": [
+      { "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}\"/scripts/sleep-blocker.sh acquire", "timeout": 10 }] }
+    ],
+    "Elicitation": [
+      { "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}\"/scripts/sleep-blocker.sh release", "timeout": 10 }] }
+    ],
+    "ElicitationResult": [
       { "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}\"/scripts/sleep-blocker.sh acquire", "timeout": 10 }] }
     ],
     "Stop": [
